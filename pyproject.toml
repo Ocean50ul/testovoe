@@ -1,0 +1,7 @@
+[project]
+name = "workmate_testovoe"
+version = "0.1.0"
+description = "Hope it works."
+requires-python = "~=3.13.0"
+
+dependencies = ["pytest", "tabulate"]
